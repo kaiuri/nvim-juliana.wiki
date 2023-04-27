@@ -48,6 +48,4 @@ require('nvim-juliana').setup (
   { colors = gruvbox('dark') }
 )
 vim.cmd.colorscheme 'juliana'
-
-
 ```
